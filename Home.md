@@ -1,6 +1,6 @@
 # 🎁 GiftTracker 🎁
 
-Welcome to the GiftTracker wiki!
+Welcome to the **GiftTracker** wiki!
 
 ## Business Requirement
 Create a software that simplifies tracking birthdays and gift ideas. 
