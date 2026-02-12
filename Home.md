@@ -2,6 +2,24 @@
 
 Welcome to the **GiftTracker** wiki!
 
+## Project Scenario
+Scenario: A Day in the Life of Emma
+
+**Morning**
+Emma scrolls through social media and noticesit’sher friend Olivia’s birthday. “Oh no! I totally forgot,” she thinks.She scrambles to find a last-minute gift but wishes she had planned ahead.
+
+**Late Morning**
+At a coffee shop, Emma overhears a colleague mentioning how they keep a list of gift ideas for friends and family throughout the year. “That’s such a good idea,” she thinks, recalling that her dad mentioned a book he wanted a few months ago—but she never wrote it down.
+
+**Lunch**
+During lunch, Emma sees an ad for a cool new gadget that would be perfect for her brother. She thinks, “His birthday isn’t for a few months, but I should remember this.” However, she knowsshe’llprobably forgetby the time she needs to buy it.
+
+**Afternoon**
+Emma texts her friend James to confirm plans for a holiday gift exchange. “Wait, what did we set as the price limit?”shewonders. She scrolls through old messages, struggling to find the details.
+
+**Evening**
+At the end of the day, Emma reflects on how much she loves giving thoughtful gifts but hates the stress of last-minute shopping.“If I had a way to track upcoming occasions and save gift ideas, I’d never be caught unprepared again,” she resolves.
+
 ## Business Requirement
 Create a software that simplifies tracking birthdays and gift ideas. 
 
