@@ -66,3 +66,21 @@ Create a software that simplifies tracking birthdays and gift ideas.
   - *[FR6.3 The user account shall be synchronized upon the entry of a new recipient record.](https://github.com/erobinson-mlis/gift-tracker/issues/29)*
   - *[NFR6.3 A user with account credentials should be able to set up account synchronization within 10 minutes.](https://github.com/erobinson-mlis/gift-tracker/issues/30)*
 
+## Feature Priority
+### Highest: 
+Record entry (FR1.1-1.5); 
+Persistent data store (2.1-2.2)
+View recipient data
+
+### Medium: 
+User account information; 
+View upcoming events 
+User reminder data
+Reminder messages (FR4.1-4.5)
+
+### Lowest: 
+Google account credentials; 
+Google Calendar Integration
+
+## Prototype
+<img width="900" height="786" alt="GiftTracker-prototype-0 1" src="https://github.com/user-attachments/assets/3dafd642-5303-4596-b66c-4f974b51e171" />
