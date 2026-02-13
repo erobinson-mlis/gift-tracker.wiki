@@ -68,19 +68,19 @@ Create a software that simplifies tracking birthdays and gift ideas.
 
 ## Feature Priority
 ### Highest: 
-1. Record entry (FR1.1-1.5); 
-2. Persistent data store (2.1-2.2)
-3. View recipient data
+1. Record entry (FR1.1-1.6); 
+2. Persistent data store (FR2.1-2.2)
+3. View recipient data by name (FR3.1-3.2)
 
 ### Medium: 
-1. User account information
-2. View upcoming events 
-3. User reminder data
-4. Reminder messages (FR4.1-4.5)
+1. View upcoming events (FR3.3)
+2. User reminder message data (4.1-4.3)
+3. Reminder messages (FR4.4-4.5)
 
 ### Lowest: 
-1. Google account credentials; 
-2. Google Calendar Integration
+1. Secure Google account credentials (6.1)
+2. Secure Google Calendar Integration (6.2-6.3)
+3. Spending suggestion data for recipient records (5.1-5.2)
 
 ## Prototype
 <img width="900" height="786" alt="GiftTracker-prototype-0 1" src="https://github.com/user-attachments/assets/3dafd642-5303-4596-b66c-4f974b51e171" />
