@@ -101,4 +101,4 @@ Create a software that simplifies gift idea tracking and purchasing for birthday
 - can be added at any point after records, but not critical function
 
 ## Prototype
-<img width=100% alt="GiftTracker-prototype-0 1" src="https://github.com/user-attachments/assets/3dafd642-5303-4596-b66c-4f974b51e171" />
+<img width=100% alt="GiftTracker-prototpye-0 2" src="https://github.com/user-attachments/assets/158cc312-a007-4484-a28d-6668a5de637d" />
