@@ -66,7 +66,7 @@ Create a software that simplifies tracking birthdays and gift ideas.
   - *[FR6.3 The user account shall be synchronized upon the entry of a new recipient record.](https://github.com/erobinson-mlis/gift-tracker/issues/29)*
   - *[NFR6.3 A user with account credentials should be able to set up account synchronization within 10 minutes.](https://github.com/erobinson-mlis/gift-tracker/issues/30)*
 
-## Feature Priority
+## Preliminary Feature Priorities
 ### Highest: 
 1. Record entry (FR1.1-1.6); 
 2. Persistent data store (FR2.1-2.2)
