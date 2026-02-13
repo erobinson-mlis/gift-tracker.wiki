@@ -36,7 +36,7 @@ Create a software that simplifies gift idea tracking and purchasing for birthday
   - *[FR1.4 A user shall record other important gifting dates (e.g., Christmas, Channukah) in the recipient record.](https://github.com/erobinson-mlis/gift-tracker/issues/6)*
   - *[FR1.5 A user shall record a list of gift ideas in the recipient record.](https://github.com/erobinson-mlis/gift-tracker/issues/7)*
     - *[FR1.5.1 A user shall enter the name of a gift in the recipient record.](https://github.com/erobinson-mlis/gift-tracker/issues/31)*
-    - *[FR1.5.2 A user shall enter gift information (item, price, and optional pruchase URL) in the gift field of the recipient record.](https://github.com/erobinson-mlis/gift-tracker/issues/32)*
+    - *[FR1.5.2 A user shall enter gift information (item, price, and optional purchase URL) in the gift field of the recipient record.](https://github.com/erobinson-mlis/gift-tracker/issues/32)*
   - *[FR1.6 A user shall select 'Create Record' operation mode to enter a new recipient.](https://github.com/erobinson-mlis/gift-tracker/issues/8)*
   - *[NFR1.1 The interface shall be intuitive and simple to use.](https://github.com/erobinson-mlis/gift-tracker/issues/9)*
   - *[NFR1.2 A trained user shall be able to create and save a new record in under 2 minutes.](https://github.com/erobinson-mlis/gift-tracker/issues/10)*
@@ -65,6 +65,11 @@ Create a software that simplifies gift idea tracking and purchasing for birthday
   - *[FR6.2 The system shall synchronize persistent data with the user's Google Calendar account.](https://github.com/erobinson-mlis/gift-tracker/issues/28)*
   - *[FR6.3 The user account shall be synchronized upon the entry of a new recipient record.](https://github.com/erobinson-mlis/gift-tracker/issues/29)*
   - *[NFR6.3 A user with account credentials should be able to set up account synchronization within 10 minutes.](https://github.com/erobinson-mlis/gift-tracker/issues/30)*
+
+## Constraints
+1. System should run in a .NET 8.0 console
+2. The system should run without an active internet connection.
+3. Calendar integration security should meet local data security regulations.
 
 ## Preliminary Feature Priorities
 ### Highest: 
