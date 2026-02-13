@@ -26,7 +26,7 @@ Emma texts her friend James to confirm plans for a holiday gift exchange. “Wai
 At the end of the day, Emma reflects on how much she loves giving thoughtful gifts but hates the stress of last-minute shopping.“If I had a way to track upcoming occasions and save gift ideas, I’d never be caught unprepared again,” she resolves.
 
 ## Business Requirement
-Create a software that simplifies tracking birthdays and gift ideas. 
+Create a software that simplifies gift idea tracking and purchasing for birthdays and other occasions.
 
 ## Use Cases
 - **UC1: A user shall record gift data for gift recipients.**
@@ -69,18 +69,31 @@ Create a software that simplifies tracking birthdays and gift ideas.
 ## Preliminary Feature Priorities
 ### Highest: 
 1. Record entry (FR1.1-1.6); 
+- necessary to have existing records in order to implement other functions
 2. Persistent data store (FR2.1-2.2)
+- persistent data needed for all later recall events
 3. View recipient data by name (FR3.1-3.2)
+- this would appear to be the most critical aspect in data retrieval
+- it is also closely tied to the record data structure
 
 ### Medium: 
 1. View upcoming events (FR3.3)
-2. User reminder message data (4.1-4.3)
+- this is an important feature for gift planning
+- must occur after records and storage are functionally complete
+2. User information for reminder message data (4.1-4.3)
+- depends on existence of stored records and retrieval
 3. Reminder messages (FR4.4-4.5)
+- must occur after data for reminders can be recorded
+- moderately important feature for functionality
 
 ### Lowest: 
 1. Secure Google account credentials (6.1)
+- security likely involves expertise beyond the current team
+- lower priority allows development of additional skills
 2. Secure Google Calendar Integration (6.2-6.3)
 3. Spending suggestion data for recipient records (5.1-5.2)
+- this functionality appears to be less likely to be used 
+- can be added at any point after records, but not critical function
 
 ## Prototype
 <img width=100% alt="GiftTracker-prototype-0 1" src="https://github.com/user-attachments/assets/3dafd642-5303-4596-b66c-4f974b51e171" />
