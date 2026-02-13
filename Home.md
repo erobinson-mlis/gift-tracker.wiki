@@ -83,4 +83,4 @@ Create a software that simplifies tracking birthdays and gift ideas.
 3. Spending suggestion data for recipient records (5.1-5.2)
 
 ## Prototype
-<img width="900" height="786" alt="GiftTracker-prototype-0 1" src="https://github.com/user-attachments/assets/3dafd642-5303-4596-b66c-4f974b51e171" />
+<img width=80% alt="GiftTracker-prototype-0 1" src="https://github.com/user-attachments/assets/3dafd642-5303-4596-b66c-4f974b51e171" />
