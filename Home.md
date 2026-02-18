@@ -85,18 +85,18 @@ Create a software that simplifies gift idea tracking and purchasing for birthday
 1. View upcoming events (FR3.3)
 - this is an important feature for gift planning
 - must occur after records and storage are functionally complete
-2. User information for reminder message data (4.1-4.3)
+2. User information for reminder message data (FR4.1-4.3)
 - depends on existence of stored records and retrieval
 3. Reminder messages (FR4.4-4.5)
 - must occur after data for reminders can be recorded
 - moderately important feature for functionality
 
 ### Lowest: 
-1. Secure Google account credentials (6.1)
+1. Secure Google account credentials (FR6.1)
 - security likely involves expertise beyond the current team
 - lower priority allows development of additional skills
-2. Secure Google Calendar Integration (6.2-6.3)
-3. Spending suggestion data for recipient records (5.1-5.2)
+2. Secure Google Calendar Integration (FR6.2-6.3)
+3. Spending suggestion data for recipient records (FR5.1-5.2)
 - this functionality appears to be less likely to be used 
 - can be added at any point after records, but not critical function
 
