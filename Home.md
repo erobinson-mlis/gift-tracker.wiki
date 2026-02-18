@@ -112,11 +112,15 @@ Create a software that simplifies gift idea tracking and purchasing for birthday
 ### Lowest: 
 - *Secure Google account credentials (FR6.1)*
   - security likely involves expertise beyond the current team
-  - lower priority allows development of additional skills
-- Secure Google Calendar Integration (FR6.2-6.3)*
+  - lower priority allows development of additional team skills
+- *Secure Google Calendar Integration (FR6.2-6.3)*
+  - security likely involves expertise beyond the current team
+  - lower priority allows development of additional team skills
+
 - Spending suggestion data for recipient records (FR5.1-5.2)*
   - this functionality appears to be less likely to be used 
   - can be added at any point after records, but not critical function
+
 
 ## Prototype
 <img width=100% alt="GiftTracker-prototpye-0 2" src="https://github.com/user-attachments/assets/158cc312-a007-4484-a28d-6668a5de637d" />
