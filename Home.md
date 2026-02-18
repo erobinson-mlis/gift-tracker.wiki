@@ -92,31 +92,31 @@ Create a software that simplifies gift idea tracking and purchasing for birthday
 ## Preliminary Feature Priorities
 ### Highest: 
 1. Record entry (FR1.1-1.6); 
-- necessary to have existing records in order to implement other functions
+  - necessary to have existing records in order to implement other functions
 2. Persistent data store (FR2.1-2.2)
-- persistent data needed for all later recall events
+  - persistent data needed for all later recall events
 3. View recipient data by name (FR3.1-3.2)
-- this would appear to be the most critical aspect in data retrieval
-- it is also closely tied to the record data structure
+  - this would appear to be the most critical aspect in data retrieval
+  - it is also closely tied to the record data structure
 
 ### Medium: 
 1. View upcoming events (FR3.3)
-- this is an important feature for gift planning
-- must occur after records and storage are functionally complete
+  - this is an important feature for gift planning
+  - must occur after records and storage are functionally complete
 2. User information for reminder message data (FR4.1-4.3)
-- depends on existence of stored records and retrieval
+  - depends on existence of stored records and retrieval
 3. Reminder messages (FR4.4-4.5)
-- must occur after data for reminders can be recorded
-- moderately important feature for functionality
+  - must occur after data for reminders can be recorded
+  - moderately important feature for functionality
 
 ### Lowest: 
 1. Secure Google account credentials (FR6.1)
-- security likely involves expertise beyond the current team
-- lower priority allows development of additional skills
+  - security likely involves expertise beyond the current team
+  - lower priority allows development of additional skills
 2. Secure Google Calendar Integration (FR6.2-6.3)
 3. Spending suggestion data for recipient records (FR5.1-5.2)
-- this functionality appears to be less likely to be used 
-- can be added at any point after records, but not critical function
+  - this functionality appears to be less likely to be used 
+  - can be added at any point after records, but not critical function
 
 ## Prototype
 <img width=100% alt="GiftTracker-prototpye-0 2" src="https://github.com/user-attachments/assets/158cc312-a007-4484-a28d-6668a5de637d" />
