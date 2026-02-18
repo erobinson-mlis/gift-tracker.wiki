@@ -30,7 +30,7 @@ Create a software that simplifies gift idea tracking and purchasing for birthday
 
 ## Use Cases
 
-- **UC1: A user shall record gift data for gift recipients.**
+### UC1: A user shall record gift data for gift recipients.
   - *Functional requirements*
     - [FR1.1 A user shall create a recipient record.](https://github.com/erobinson-mlis/gift-tracker/issues/3)
     - [FR1.2 A user shall record the name of the recipient in the recipient record.](https://github.com/erobinson-mlis/gift-tracker/issues/4)
@@ -45,7 +45,7 @@ Create a software that simplifies gift idea tracking and purchasing for birthday
     - [NFR1.2 A trained user shall be able to create and save a new record in under 1 minute.](https://github.com/erobinson-mlis/gift-tracker/issues/10)
    
 
-- **UC2: A user shall save recipient records to a persistent data file**
+### UC2: A user shall save recipient records to a persistent data file
   - *Functional requirements*
     - [FR2.1 A user shall save new recipient records to the persistent data file upon creation.](https://github.com/erobinson-mlis/gift-tracker/issues/12)
     - [FR2.2 A user shall select 'Read Data' mode to view records.](https://github.com/erobinson-mlis/gift-tracker/issues/13)
@@ -53,7 +53,7 @@ Create a software that simplifies gift idea tracking and purchasing for birthday
     - [NFR2.1 Database should scale up to 1000 entries without significant impact to use.](https://github.com/erobinson-mlis/gift-tracker/issues/14)
     - [NFR2.2 The data file shall be saved to persistent memory within 2 seconds.](https://github.com/erobinson-mlis/gift-tracker/issues/15)
 
-- **UC3: A user shall read the database to examine recipient information.**
+### UC3: A user shall read the database to examine recipient information.
   - *Functional requirements*
     - [FR3.1 A user shall select 'Load Data' to read data from the persistent data file.](https://github.com/erobinson-mlis/gift-tracker/issues/16)
     - [FR3.2 A user shall select a recipient by name to view the recipient record.](https://github.com/erobinson-mlis/gift-tracker/issues/17)
@@ -61,7 +61,7 @@ Create a software that simplifies gift idea tracking and purchasing for birthday
   - *Non-functional requirements*
     - [NFR3.1 The user should be able to load the data file for viewing within 2 sec.](https://github.com/erobinson-mlis/gift-tracker/issues/34)
 
-- **UC4: A user shall receive automated reminder announcements ahead of gifting dates.**
+### UC4: A user shall receive automated reminder announcements ahead of gifting dates.
   - *Functional requirements*
     - [FR4.1 A user shall login to their personal account to manage their data.](https://github.com/erobinson-mlis/gift-tracker/issues/19)
     - [FR4.2 A user shall enter their account email to receive email reminders.](https://github.com/erobinson-mlis/gift-tracker/issues/20)
@@ -71,12 +71,12 @@ Create a software that simplifies gift idea tracking and purchasing for birthday
   - *Non-functional requirements*
     - [NFR4.1 Once account information is entered, reminders should be sent without action from the user.](https://github.com/erobinson-mlis/gift-tracker/issues/24)
 
-- **UC5: A user shall enter spending suggestions into recipient records.**
+### UC5: A user shall enter spending suggestions into recipient records.
   - *Functional requirements*
     - [FR5.1 A user shall optionally enter a suggested gift cost (min/max) in a recipient record.](https://github.com/erobinson-mlis/gift-tracker/issues/25?reload=1)
     - [FR5.2 A user shall optionally enter a suggested amount (min/max) for specific occasions.](https://github.com/erobinson-mlis/gift-tracker/issues/26)
 
-- **UC6 Recipient records shall integrate with online calendar, such as Google Calendar.**
+### UC6 Recipient records shall integrate with online calendar, such as Google Calendar.
   - *Functional requirements*
     - [FR6.1 A user shall securely enter account credentials for a Google cloud account.](https://github.com/erobinson-mlis/gift-tracker/issues/27)
     - [FR6.2 The system shall synchronize persistent data with the user's Google Calendar account.](https://github.com/erobinson-mlis/gift-tracker/issues/28)
