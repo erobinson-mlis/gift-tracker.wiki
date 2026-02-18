@@ -90,7 +90,7 @@ Create a software that simplifies gift idea tracking and purchasing for birthday
 3. Calendar integration security should meet local data security regulations.
 
 ## Preliminary Feature Priorities
-### Highest: 
+### High priority
 - *Record entry (FR1.1-1.6)* 
   - necessary to have existing records in order to implement other functions
 - *Persistent data store (FR2.1-2.2)*
@@ -99,7 +99,7 @@ Create a software that simplifies gift idea tracking and purchasing for birthday
   - this would appear to be the most critical aspect in data retrieval
   - it is also closely tied to the record data structure
 
-### Medium: 
+### Medium priority
 - *View upcoming events (FR3.3)*
   - this is an important feature for gift planning
   - must occur after records and storage are functionally complete
@@ -109,7 +109,7 @@ Create a software that simplifies gift idea tracking and purchasing for birthday
   - must occur after data for reminders can be recorded
   - moderately important feature for functionality
 
-### Lowest: 
+### Low priority
 - *Secure Google account credentials (FR6.1)*
   - security likely involves expertise beyond the current team
   - lower priority allows development of additional team skills
