@@ -42,8 +42,8 @@ Create a software that simplifies gift idea tracking and purchasing for birthday
     - [FR1.6 A user shall select 'Create Record' operation mode to enter a new recipient.](https://github.com/erobinson-mlis/gift-tracker/issues/8)
   - *Non-functional requirements*
     - [NFR1.1 The interface shall be intuitive and simple to use.](https://github.com/erobinson-mlis/gift-tracker/issues/9)
-    - [NFR1.2 A trained user shall be able to create and save a new record in under 2 minutes.](https://github.com/erobinson-mlis/gift-tracker/issues/10)
-    - [NFR1.3 The data file shall be saved to persistent memory within 2 seconds.](https://github.com/erobinson-mlis/gift-tracker/issues/11)
+    - [NFR1.2 A trained user shall be able to create and save a new record in under 1 minute.](https://github.com/erobinson-mlis/gift-tracker/issues/10)
+   
 
 - **UC2: A user shall save recipient records to a persistent data file**
   - *Functional requirements*
@@ -51,7 +51,7 @@ Create a software that simplifies gift idea tracking and purchasing for birthday
     - [FR2.2 A user shall select 'Read Data' mode to view records.](https://github.com/erobinson-mlis/gift-tracker/issues/13)
   - *Non-functional requirements*  
     - [NFR2.1 Database should scale up to 1000 entries without significant impact to use.](https://github.com/erobinson-mlis/gift-tracker/issues/14)
-    - [NFR2.2 The user should save the data file to storage within 2 sec.](https://github.com/erobinson-mlis/gift-tracker/issues/15)
+    - [NFR2.2 The data file shall be saved to persistent memory within 2 seconds.](https://github.com/erobinson-mlis/gift-tracker/issues/15)
 
 - **UC3: A user shall read the database to examine recipient information.**
   - *Functional requirements*
@@ -59,7 +59,7 @@ Create a software that simplifies gift idea tracking and purchasing for birthday
     - [FR3.2 A user shall select a recipient by name to view the recipient record.](https://github.com/erobinson-mlis/gift-tracker/issues/17)
     - [FR3.3 A user shall view a list of upcoming gifting dates.](https://github.com/erobinson-mlis/gift-tracker/issues/18)
   - *Non-functional requirements*
-    - [NFR3.1 The user should be able to load the data file for viewing within 2 sec.]
+    - [NFR3.1 The user should be able to load the data file for viewing within 2 sec.](https://github.com/erobinson-mlis/gift-tracker/issues/34)
 
 - **UC4: A user shall receive automated reminder announcements ahead of gifting dates.**
   - *Functional requirements*
