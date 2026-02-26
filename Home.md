@@ -130,5 +130,5 @@ Create a software that simplifies gift idea tracking and purchasing for birthday
 <img width=100% alt="GiftTracker-Class-Diagram" src="https://github.com/user-attachments/assets/a94e540e-c263-4d01-81f4-888b38690fe3" />
 
 ### Activity Diagram
-![Activity-Diagram](https://github.com/user-attachments/assets/b8942b09-ddba-45cd-96ee-3247f8646d19)
+<img width=100% alt="GiftTracker-Activity-Diagram" src="https://github.com/user-attachments/assets/9a2c5b1a-973e-4e9e-b33a-3609e1e3d231" />
 
