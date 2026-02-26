@@ -124,3 +124,9 @@ Create a software that simplifies gift idea tracking and purchasing for birthday
 
 ## Prototype
 <img width=100% alt="GiftTracker-prototpye-0 2" src="https://github.com/user-attachments/assets/158cc312-a007-4484-a28d-6668a5de637d" />
+
+## Domain Model
+### Class Diagram
+<img width=100% alt="Class--Diagram" src="https://github.com/user-attachments/assets/743e69ec-3efe-4f42-8f5d-528630108a4e" />
+
+
