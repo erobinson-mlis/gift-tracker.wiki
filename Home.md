@@ -122,18 +122,21 @@ Create a software that simplifies gift idea tracking and purchasing for birthday
   - can be added at any point after records, but not critical function
 
 
-## Prototype
-<img width=100% alt="GiftTracker-prototpye-0 2" src="https://github.com/user-attachments/assets/158cc312-a007-4484-a28d-6668a5de637d" />
+## Prototypes
+### Prototype V1
+<img width=70% alt="GiftTracker-prototpye-0 2" src="https://github.com/user-attachments/assets/158cc312-a007-4484-a28d-6668a5de637d" />
+### Prototype V2
+<img width="908" height="783" alt="image" src="https://github.com/user-attachments/assets/0bca8d41-00fd-4215-bca9-3669bb1dda47" />
 
 ## Domain Model
 ### Class Diagram
-<img width=100% alt="GiftTracker-Class-Diagram" src="https://github.com/user-attachments/assets/a94e540e-c263-4d01-81f4-888b38690fe3" />
+<img width=70% alt="GiftTracker-Class-Diagram" src="https://github.com/user-attachments/assets/a94e540e-c263-4d01-81f4-888b38690fe3" />
 
 ### Activity Diagram
-<img width=100% alt="GiftTracker-Activity-Diagram" src="https://github.com/user-attachments/assets/9a2c5b1a-973e-4e9e-b33a-3609e1e3d231" />
+<img width=79% alt="GiftTracker-Activity-Diagram" src="https://github.com/user-attachments/assets/9a2c5b1a-973e-4e9e-b33a-3609e1e3d231" />
 
 ## User Interface
-<img width=100% alt="GiftTracker-User-Interface" src="https://github.com/user-attachments/assets/7bcfeb81-b541-4d76-9e16-2b4f72634407" />
+<img width="908" height="783" alt="GiftTracker-User-interface" src="https://github.com/user-attachments/assets/a668e99d-1578-49c4-a1ea-9862a2f4eca7" />
 
 
 
