@@ -138,8 +138,13 @@ Create a software that simplifies gift idea tracking and purchasing for birthday
 <img width=90% alt="GiftTracker-Activity-Diagram" src="https://github.com/user-attachments/assets/74603bbb-eede-4e98-a2a3-d9f3fb8c54f6" />
 
 
-## System Architecture
-<img width=90% alt="GiftTracker-System-Architecture" src="https://github.com/user-attachments/assets/ff115df4-53b8-4bb4-8c72-2139183a5f16" />
+## Architecture
+### System Architecture
+<img width=90% alt="GiftTracker-System-Architecture" src="https://github.com/user-attachments/assets/cf72c9a0-c82e-4b08-888e-309a8f347a02" />
 
-## User Interface
+### UI Architecture
+<img width=90% alt="GiftTracker-UI-Architecture" src="https://github.com/user-attachments/assets/6b731e54-237e-4317-b28e-b67c7c7f5439" />
+
+
+## User Interface Logic
 <img width=90% alt="GiftTracker-User-interface" src="https://github.com/user-attachments/assets/a668e99d-1578-49c4-a1ea-9862a2f4eca7" />
