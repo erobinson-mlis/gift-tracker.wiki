@@ -1,10 +1,10 @@
 # 🎁 GiftTracker 🎁
 
-Welcome to the **GiftTracker** wiki!
+## Welcome to the **GiftTracker** wiki!
 
 Software to simplify gift idea tracking and purchasing for birthdays and other occasions.
 
-# Documentation
+## Documentation
 [Project Scenario](https://github.com/erobinson-mlis/gift-tracker/wiki/Project-Scenario)
 
 [Business Requirements](https://github.com/erobinson-mlis/gift-tracker/wiki/Business-Requirements)
