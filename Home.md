@@ -124,25 +124,25 @@ Create a software that simplifies gift idea tracking and purchasing for birthday
 
 ### Prototypes
 #### Prototype V1
-<img width=90% alt="GiftTracker-prototpye-0 2" src="https://github.com/user-attachments/assets/158cc312-a007-4484-a28d-6668a5de637d" />
+<img width=100% alt="GiftTracker-prototpye-0 2" src="https://github.com/user-attachments/assets/158cc312-a007-4484-a28d-6668a5de637d" />
 
 #### Prototype V2
-<img width=90% alt="image" src="https://github.com/user-attachments/assets/0bca8d41-00fd-4215-bca9-3669bb1dda47" />
+<img width=100% alt="image" src="https://github.com/user-attachments/assets/0bca8d41-00fd-4215-bca9-3669bb1dda47" />
 
 ## System Design
 ### Domain Model
 #### Class Diagram
-<img width=90% alt="GiftTracker-Class-Diagram" src="https://github.com/user-attachments/assets/a94e540e-c263-4d01-81f4-888b38690fe3" />
+<img width=100% alt="GiftTracker-Class-Diagram" src="https://github.com/user-attachments/assets/a94e540e-c263-4d01-81f4-888b38690fe3" />
 
 #### Activity Diagram
-<img width=90% alt="GiftTracker-Activity-Diagram" src="https://github.com/user-attachments/assets/74603bbb-eede-4e98-a2a3-d9f3fb8c54f6" />
+<img width=100% alt="GiftTracker-Activity-Diagram" src="https://github.com/user-attachments/assets/74603bbb-eede-4e98-a2a3-d9f3fb8c54f6" />
 
 ### Architecture
 #### System Architecture
-<img width=90% alt="GiftTracker-System-Architecture" src="https://github.com/user-attachments/assets/cf72c9a0-c82e-4b08-888e-309a8f347a02" />
+<img width=100% alt="GiftTracker-System-Architecture" src="https://github.com/user-attachments/assets/cf72c9a0-c82e-4b08-888e-309a8f347a02" />
 
 #### UI Architecture
-<img width=90% alt="GiftTracker-UI-Architecture" src="https://github.com/user-attachments/assets/6b731e54-237e-4317-b28e-b67c7c7f5439" />
+<img width=100% alt="GiftTracker-UI-Architecture" src="https://github.com/user-attachments/assets/6b731e54-237e-4317-b28e-b67c7c7f5439" />
 
 ### User Interface Logic
 #### Record entry (console interface)
