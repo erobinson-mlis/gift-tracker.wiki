@@ -28,9 +28,9 @@ At the end of the day, Emma reflects on how much she loves giving thoughtful gif
 ## Business Requirement
 Create a software that simplifies gift idea tracking and purchasing for birthdays and other occasions.
 
-## Use Cases
+### Use Cases
 
-### UC1: A user shall record gift data for gift recipients.
+#### UC1: A user shall record gift data for gift recipients.
   - *Functional requirements*
     - [FR1.1 A user shall create a recipient record.](https://github.com/erobinson-mlis/gift-tracker/issues/3)
     - [FR1.2 A user shall record the name of the recipient in the recipient record.](https://github.com/erobinson-mlis/gift-tracker/issues/4)
@@ -45,7 +45,7 @@ Create a software that simplifies gift idea tracking and purchasing for birthday
     - [NFR1.2 A trained user shall be able to create and save a new record in under 1 minute.](https://github.com/erobinson-mlis/gift-tracker/issues/10)
    
 
-### UC2: A user shall save recipient records to a persistent data file
+#### UC2: A user shall save recipient records to a persistent data file
   - *Functional requirements*
     - [FR2.1 A user shall save new recipient records to the persistent data file upon creation.](https://github.com/erobinson-mlis/gift-tracker/issues/12)
     - [FR2.2 A user shall select 'Read Data' mode to view records.](https://github.com/erobinson-mlis/gift-tracker/issues/13)
@@ -53,7 +53,7 @@ Create a software that simplifies gift idea tracking and purchasing for birthday
     - [NFR2.1 Database should scale up to 1000 entries without significant impact to use.](https://github.com/erobinson-mlis/gift-tracker/issues/14)
     - [NFR2.2 The data file shall be saved to persistent memory within 2 seconds.](https://github.com/erobinson-mlis/gift-tracker/issues/15)
 
-### UC3: A user shall read the database to examine recipient information.
+#### UC3: A user shall read the database to examine recipient information.
   - *Functional requirements*
     - [FR3.1 A user shall select 'Load Data' to read data from the persistent data file.](https://github.com/erobinson-mlis/gift-tracker/issues/16)
     - [FR3.2 A user shall select a recipient by name to view the recipient record.](https://github.com/erobinson-mlis/gift-tracker/issues/17)
@@ -61,7 +61,7 @@ Create a software that simplifies gift idea tracking and purchasing for birthday
   - *Non-functional requirements*
     - [NFR3.1 The user should be able to load the data file for viewing within 2 sec.](https://github.com/erobinson-mlis/gift-tracker/issues/34)
 
-### UC4: A user shall receive automated reminder announcements ahead of gifting dates.
+#### UC4: A user shall receive automated reminder announcements ahead of gifting dates.
   - *Functional requirements*
     - [FR4.1 A user shall login to their personal account to manage their data.](https://github.com/erobinson-mlis/gift-tracker/issues/19)
     - [FR4.2 A user shall enter their account email to receive email reminders.](https://github.com/erobinson-mlis/gift-tracker/issues/20)
@@ -71,12 +71,12 @@ Create a software that simplifies gift idea tracking and purchasing for birthday
   - *Non-functional requirements*
     - [NFR4.1 Once account information is entered, reminders should be sent without action from the user.](https://github.com/erobinson-mlis/gift-tracker/issues/24)
 
-### UC5: A user shall enter spending suggestions into recipient records.
+#### UC5: A user shall enter spending suggestions into recipient records.
   - *Functional requirements*
     - [FR5.1 A user shall optionally enter a suggested gift cost (min/max) in a recipient record.](https://github.com/erobinson-mlis/gift-tracker/issues/25?reload=1)
     - [FR5.2 A user shall optionally enter a suggested amount (min/max) for specific occasions.](https://github.com/erobinson-mlis/gift-tracker/issues/26)
 
-### UC6 Recipient records shall integrate with online calendar, such as Google Calendar.
+#### UC6 Recipient records shall integrate with online calendar, such as Google Calendar.
   - *Functional requirements*
     - [FR6.1 A user shall securely enter account credentials for a Google cloud account.](https://github.com/erobinson-mlis/gift-tracker/issues/27)
     - [FR6.2 The system shall synchronize persistent data with the user's Google Calendar account.](https://github.com/erobinson-mlis/gift-tracker/issues/28)
@@ -84,13 +84,13 @@ Create a software that simplifies gift idea tracking and purchasing for birthday
   - *Non-functional requirements* 
     - [NFR6.3 A user with account credentials should be able to set up account synchronization within 10 minutes.](https://github.com/erobinson-mlis/gift-tracker/issues/30)
 
-## Constraints
+### Constraints
 1. System should run in a .NET 8.0 console
 2. The system should run without an active internet connection.
 3. Calendar integration security should meet local data security regulations.
 
-## Preliminary Feature Priorities
-### High priority
+### Preliminary Feature Priorities
+#### High priority
 - *Record entry (FR1.1-1.6)* 
   - necessary to have existing records in order to implement other functions
 - *Persistent data store (FR2.1-2.2)*
@@ -99,7 +99,7 @@ Create a software that simplifies gift idea tracking and purchasing for birthday
   - this would appear to be the most critical aspect in data retrieval
   - it is also closely tied to the record data structure
 
-### Medium priority
+#### Medium priority
 - *View upcoming events (FR3.3)*
   - this is an important feature for gift planning
   - must occur after records and storage are functionally complete
@@ -109,7 +109,7 @@ Create a software that simplifies gift idea tracking and purchasing for birthday
   - must occur after data for reminders can be recorded
   - moderately important feature for functionality
 
-### Low priority
+#### Low priority
 - *Secure Google account credentials (FR6.1)*
   - security likely involves expertise beyond the current team
   - lower priority allows development of additional team skills
@@ -122,31 +122,30 @@ Create a software that simplifies gift idea tracking and purchasing for birthday
   - can be added at any point after records, but not critical function
 
 
-## Prototypes
-### Prototype V1
+### Prototypes
+#### Prototype V1
 <img width=90% alt="GiftTracker-prototpye-0 2" src="https://github.com/user-attachments/assets/158cc312-a007-4484-a28d-6668a5de637d" />
 
-### Prototype V2
+#### Prototype V2
 <img width=90% alt="image" src="https://github.com/user-attachments/assets/0bca8d41-00fd-4215-bca9-3669bb1dda47" />
 
-
-## Domain Model
-### Class Diagram
+## System Design
+### Domain Model
+#### Class Diagram
 <img width=90% alt="GiftTracker-Class-Diagram" src="https://github.com/user-attachments/assets/a94e540e-c263-4d01-81f4-888b38690fe3" />
 
-### Activity Diagram
+#### Activity Diagram
 <img width=90% alt="GiftTracker-Activity-Diagram" src="https://github.com/user-attachments/assets/74603bbb-eede-4e98-a2a3-d9f3fb8c54f6" />
 
-
-## Architecture
-### System Architecture
+### Architecture
+#### System Architecture
 <img width=90% alt="GiftTracker-System-Architecture" src="https://github.com/user-attachments/assets/cf72c9a0-c82e-4b08-888e-309a8f347a02" />
 
-### UI Architecture
+#### UI Architecture
 <img width=90% alt="GiftTracker-UI-Architecture" src="https://github.com/user-attachments/assets/6b731e54-237e-4317-b28e-b67c7c7f5439" />
 
-## User Interface Logic
-### Record entry (console interface)
+### User Interface Logic
+#### Record entry (console interface)
 Loop Main: `MAIN_LOOP`
   - Select mode > (Create record, View, Exit)
   - Create record
@@ -166,7 +165,7 @@ Loop Main: `MAIN_LOOP`
          - if No:
            - Return to `MAIN_LOOP`
 
-### View upcoming dates (console entry)
+#### View upcoming dates (console entry)
 Loop Main: `MAIN_LOOP`
   - Select mode > (Create record, View, Exit)
     - View
@@ -183,7 +182,7 @@ Loop Main: `MAIN_LOOP`
                 - if Exit:
                   - END
 
-### View record (console entry)
+#### View record (console entry)
 Loop Main: `MAIN_LOOP`
   - Select mode > (Create record, View, Exit)
     - View
@@ -203,5 +202,5 @@ Loop Main: `MAIN_LOOP`
                 - if Exit:
                   - END
 
-### See [UI Prototypes](https://github.com/erobinson-mlis/gift-tracker/wiki#prototypes) for visual GUI interface
+#### See [UI Prototypes](https://github.com/erobinson-mlis/gift-tracker/wiki#prototypes) for visual GUI interface
 
