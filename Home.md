@@ -5,8 +5,11 @@ Welcome to the **GiftTracker** wiki!
 Software to simplify gift idea tracking and purchasing for birthdays and other occasions.
 
 # Documentation
-[Project Scenario]()
+[Project Scenario](https://github.com/erobinson-mlis/gift-tracker/wiki/Project-Scenario)
+
 [Business Requirements](https://github.com/erobinson-mlis/gift-tracker/wiki/Business-Requirements)
+
 [Prototypes](https://github.com/erobinson-mlis/gift-tracker/wiki/Prototypes)
+
 [System Design](https://github.com/erobinson-mlis/gift-tracker/wiki/System-Design)
 
