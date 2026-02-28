@@ -1,0 +1,73 @@
+## Domain Model
+### Class Diagram
+<img width=100% alt="GiftTracker-Class-Diagram" src="https://github.com/user-attachments/assets/a94e540e-c263-4d01-81f4-888b38690fe3" />
+
+### Activity Diagram
+<img width=100% alt="GiftTracker-Activity-Diagram" src="https://github.com/user-attachments/assets/74603bbb-eede-4e98-a2a3-d9f3fb8c54f6" />
+
+## Architecture
+### System Architecture
+<img width=100% alt="GiftTracker-System-Architecture" src="https://github.com/user-attachments/assets/cf72c9a0-c82e-4b08-888e-309a8f347a02" />
+
+### UI Architecture
+<img width=100% alt="GiftTracker-UI-Architecture" src="https://github.com/user-attachments/assets/6b731e54-237e-4317-b28e-b67c7c7f5439" />
+
+## User Interface Logic
+### Record entry (console interface)
+Loop Main: `MAIN_LOOP`
+  - Select mode > (Create record, View, Exit)
+  - Create record
+    - Enter loop: `LOOP_RECORD_CREATION`
+        - Enter recipient name: `recipient_name`
+        - Enter birthdate: `recipient_birthdate`
+        - Enter gift description: `gift_description`
+        - Enter gift price (optional): `gift_price`
+        - Enter vendor name (optional): `vendor_name`
+        - Enter vendor URL (optional): `vendor_url`
+        - Select Save data
+        - Save data : `datafile.json`
+        - Display "Enter another record?"
+        - Select (Yes, No)
+         - if Yes: 
+           - Enter loop: `LOOP_RECORD_CREATION`
+         - if No:
+           - Return to `MAIN_LOOP`
+
+### View upcoming dates (console entry)
+Loop Main: `MAIN_LOOP`
+  - Select mode > (Create record, View, Exit)
+    - View
+      - Enter View loop: LOOP_VIEW:
+        - Select view (Record, Upcoming dates)
+          - Upcoming dates
+            - Enter loop: `LOOP_UPCOMING_DATES`
+              - Display upcoming dates: `display_upcoming_dates`
+              - Select (Go back, Home, Exit)
+                - if Go back:
+                  - Enter Select view loop : SELECT_VIEW
+                - if Home: 
+                  - Return to `MAIN_LOOP`
+                - if Exit:
+                  - END
+
+### View record (console entry)
+Loop Main: `MAIN_LOOP`
+  - Select mode > (Create record, View, Exit)
+    - View
+      - Enter View loop: LOOP_VIEW:
+        - Select view (View Record, View upcoming dates)
+          - View record
+            - Enter loop: `LOOP_VIEW_RECORD`
+              - Display record selection: `select_record`
+                - Enter recipient name
+                - Submit
+              - Display recipient record : `record_id`
+              - Select (Go back, Home, Exit)
+                - if Go back:
+                  - Enter Select view loop : SELECT_VIEW
+                - if Home: 
+                  - Return to `MAIN_LOOP`
+                - if Exit:
+                  - END
+
+### See [UI Prototypes](https://github.com/erobinson-mlis/gift-tracker/wiki#prototypes) for visual GUI interface
