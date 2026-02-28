@@ -166,35 +166,21 @@ Loop Main: `MAIN_LOOP`
          - if No:
            - Return to `MAIN_LOOP`
 
-### View upcoming dates
+### View upcoming dates (console entry)
 Loop Main: `MAIN_LOOP`
   - Select mode > (Create record, View, Exit)
   - View
-  - Select view (Record, Upcoming dates)
+    - Select view (Record, Upcoming dates)
     - Upcoming dates
-    - Enter loop: `LOOP_UPCOMING_DATES`
-    - Display upcoming dates: `display_upcoming_dates`
-    - Select (Go back, Home, Exit)
-      - if Go back:
-          - Enter loop: Select
-      - if Home: 
-          - Return to `MAIN_LOOP`
-    if Exit:
-      END
+      - Enter loop: `LOOP_UPCOMING_DATES`
+      - Display upcoming dates: `display_upcoming_dates`
+      - Select (Go back, Home, Exit)
+        - if Go back:
+            - Enter 
+        - if Home: 
+            - Return to `MAIN_LOOP`
+        - if Exit:
+            - END
 
+### See [UI Prototypes](https://github.com/erobinson-mlis/gift-tracker/wiki#prototypes) for visual GUI interface
 
-
-
-
-
-
-
-
-
-
-
-
-  
-
-
-### See UI prototype above
