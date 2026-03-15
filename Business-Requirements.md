@@ -12,6 +12,8 @@ Create a software that simplifies gift idea tracking and purchasing for birthday
     - [FR1.5.1 A user shall enter the name of a gift in the recipient record.](https://github.com/erobinson-mlis/gift-tracker/issues/31)
     - [FR1.5.2 A user shall enter gift information (item, price, and optional purchase URL) in the gift field of the recipient record.](https://github.com/erobinson-mlis/gift-tracker/issues/32)
     - [FR1.6 A user shall select 'Create Record' operation mode to enter a new recipient.](https://github.com/erobinson-mlis/gift-tracker/issues/8)
+    - [FR1.7 A user shall confirm record creation details before saving to datafile.](https://github.com/erobinson-mlis/gift-tracker/issues/39) 
+
   - *Non-functional requirements*
     - [NFR1.1 The interface shall be intuitive and simple to use.](https://github.com/erobinson-mlis/gift-tracker/issues/9)
     - [NFR1.2 A trained user shall be able to create and save a new record in under 1 minute.](https://github.com/erobinson-mlis/gift-tracker/issues/10)
