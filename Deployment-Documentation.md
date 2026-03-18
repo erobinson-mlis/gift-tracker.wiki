@@ -3,7 +3,7 @@ This document is intended for semi-technical persons and describes how to run an
 ### Download the executable
 * Go to the latest release page
     * https://github.com/erobinson-mlis/gift-tracker/releases
-* Download the executable named GiftTrackerProject.zzip
+* Download the executable named GiftTrackerProject.zip
 * Unzip this file in your local directory using your system's zip tool.
 
 ### Running the application
