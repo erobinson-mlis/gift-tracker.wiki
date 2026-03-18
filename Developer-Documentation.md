@@ -11,7 +11,7 @@ This document describes to how to replicate the development environment for this
 
 ### Testing
 * `cd` into the solution folder
-    * GiftTrackerProject
+    * `cd GiftTrackerProject`
 * Run the `test` command
     * `dotnet test`
     * If you can see the tests passing you have successfully installed the development environment.
