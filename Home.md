@@ -15,3 +15,5 @@ Software to simplify gift idea tracking and purchasing for birthdays and other o
 
 [**Developer Documentation**](https://github.com/erobinson-mlis/gift-tracker/wiki/Developer-Documentation)
 
+[**Deployment Documentation**](https://github.com/erobinson-mlis/gift-tracker/wiki/Deployment-Documentation)
+
