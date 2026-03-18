@@ -9,7 +9,7 @@ This document demonstrates for application users how to run and use the running 
 * When the application loads, you will be presented with a selection for viewing records or adding records.
 
 
-    <div center><img width=40% alt="mainmenu" src="https://github.com/user-attachments/assets/0261b60e-3b8e-441a-93cb-1701d337238f" /></div>
+    </br><img width=40% alt="mainmenu" src="https://github.com/user-attachments/assets/0261b60e-3b8e-441a-93cb-1701d337238f" /></br>
 
 
     * Enter `view` to view the list of already created records.
@@ -20,7 +20,7 @@ This document demonstrates for application users how to run and use the running 
 * Selecting `view` from the main menu will present the user with a list of all previously entered records. 
 
 
-    <div center><img width=40% alt="viewrecords" src="https://github.com/user-attachments/assets/1f13d713-897f-49e7-82b6-5a8dbf599e8d" /></div>
+    </br><img width=40% alt="viewrecords" src="https://github.com/user-attachments/assets/1f13d713-897f-49e7-82b6-5a8dbf599e8d" /></br>
 
 
     * This display will remain until the user presses another key to continue
@@ -31,13 +31,13 @@ This document demonstrates for application users how to run and use the running 
     * If a file does not yet exist, such as on an initial run of the application, the system will create a data file and inform you of its location. 
 
 
-    <div center><img width=40% alt="nodatafileexists" src="https://github.com/user-attachments/assets/9e36d777-b936-4a2f-ba90-f8afe1326f12" /></div>
+    </br><img width=40% alt="nodatafileexists" src="https://github.com/user-attachments/assets/9e36d777-b936-4a2f-ba90-f8afe1326f12" /></br>
 
 
     * Viewing an empty data file will prompt the system to display a message that there is no data. Return to the main menu by pressing any key and select `add` to add new records to your data file.
 
 
-    <div center><img text-align="center" width=40% alt="emptydatafile" src="https://github.com/user-attachments/assets/880f56a7-8246-4725-9859-a041dacef291" /></div>
+    </br><img text-align="center" width=40% alt="emptydatafile" src="https://github.com/user-attachments/assets/880f56a7-8246-4725-9859-a041dacef291" /></br>
 
 
     * Return to the main menu by pressing any key and select `add` to add new records to your data file.
@@ -52,6 +52,8 @@ This document demonstrates for application users how to run and use the running 
             * **Note this field is required and cannot be left blank.**
             * A message will prompt you to enter non-valid data if you try to leave this field empty. 
 
+            </br><img width="377" height="141" alt="requiredfirstname" src="https://github.com/user-attachments/assets/bab63faa-8870-440c-a4c3-c5c417a67c03" /></br>
+
         * Enter the last name of the gift recipient and press `Enter`.
             * The system will automatically convert entries to sentence case.
         * Enter the birthday of the recipient and press `Enter`.
@@ -64,8 +66,13 @@ This document demonstrates for application users how to run and use the running 
         * Enter an optional URL for a vendor website for this item if available.
         * Enter a price suggestion for this gift. 
 
+        </br><img width="502" height="426" alt="dataentry" src="https://github.com/user-attachments/assets/ead7a1a6-3203-4bd1-8214-d1d237c57977" /></br>
+
 * Saving the recipient record
     * Once all data fields have been entered (or left blank), the system will list the data as entered for confirmation. 
+
+    <br><img width="394" height="234" alt="dataconfirmation" src="https://github.com/user-attachments/assets/51d2abd9-8f3a-4862-9fd0-bdc1f07b5e47" /></br>
+
         * If the data is correct, enter `yes` to save the new record to your datafile.
         * If the data is not correct, enter `no`, and the file will not be saved. You can then select `add` to re-enter the data and reconfirm. 
     * Saving the data adds the record to the local data store.
