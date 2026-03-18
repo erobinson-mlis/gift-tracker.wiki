@@ -18,8 +18,8 @@ This document describes to how to replicate the development environment for this
 
 ### Running
 * From the main project directory: 
-   * `cd` into the solution: `cd GiftTrackerProject`
-   * `cd into solution: `cd GiftTracker`
+   * `cd` into the the solution directory: `cd GiftTrackerProject`
+   * `cd` into the project directory: `cd GiftTracker`
    * enter `dotnet run` to run the solution
 
 ### Development
