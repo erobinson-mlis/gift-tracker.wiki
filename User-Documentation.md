@@ -71,7 +71,7 @@ This document demonstrates for application users how to run and use the running 
 * Saving the recipient record
     * Once all data fields have been entered (or left blank), the system will list the data as entered for confirmation. 
 
-    <br><img width="394" height="234" alt="dataconfirmation" src="https://github.com/user-attachments/assets/51d2abd9-8f3a-4862-9fd0-bdc1f07b5e47" /></br>
+    * <br><img width="394" height="234" alt="dataconfirmation" src="https://github.com/user-attachments/assets/51d2abd9-8f3a-4862-9fd0-bdc1f07b5e47" /></br>
 
         * If the data is correct, enter `yes` to save the new record to your datafile.
         * If the data is not correct, enter `no`, and the file will not be saved. You can then select `add` to re-enter the data and reconfirm. 
