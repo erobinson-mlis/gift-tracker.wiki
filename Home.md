@@ -2,7 +2,7 @@
 
 ## Welcome to the **GiftTracker** wiki!
 
-Software to simplify gift idea tracking and purchasing for birthdays and other occasions.
+Software to simplify date tracking, gift idea tracking and gift purchasing for birthdays.
 
 ## Documentation
 [**Project Scenario**](https://github.com/erobinson-mlis/gift-tracker/wiki/Project-Scenario)
