@@ -8,16 +8,20 @@ This document demonstrates for application users how to run and use the running 
 #### Main menu
 * When the application loads, you will be presented with a selection for viewing records or adding records.
 
-<img class="center" width=25% alt="mainmenu" src="https://github.com/user-attachments/assets/0261b60e-3b8e-441a-93cb-1701d337238f" />
 
-* Enter `view` to view the list of already created records.
-* Enter `add` to add an additional record to the data store.
-* Enter `exit` to exit the application and return to the terminal.
+    <div center><img width=40% alt="mainmenu" src="https://github.com/user-attachments/assets/0261b60e-3b8e-441a-93cb-1701d337238f" /></div>
+
+
+    * Enter `view` to view the list of already created records.
+    * Enter `add` to add an additional record to the data store.
+    * Enter `exit` to exit the application and return to the terminal.
 
 #### Viewing existing gifting records
 * Selecting `view` from the main menu will present the user with a list of all previously entered records. 
 
-    * <img text-align="center" width=25% alt="viewrecords" src="https://github.com/user-attachments/assets/1f13d713-897f-49e7-82b6-5a8dbf599e8d" />
+
+    <div center><img width=40% alt="viewrecords" src="https://github.com/user-attachments/assets/1f13d713-897f-49e7-82b6-5a8dbf599e8d" /></div>
+
 
     * This display will remain until the user presses another key to continue
         * Pressing a key will return the user to the main menu.
@@ -26,11 +30,15 @@ This document demonstrates for application users how to run and use the running 
     * The system will store all records in a local `.txt` file. 
     * If a file does not yet exist, such as on an initial run of the application, the system will create a data file and inform you of its location. 
 
-    * <img width="369" height="181" alt="nodatafileexists" src="https://github.com/user-attachments/assets/9e36d777-b936-4a2f-ba90-f8afe1326f12" />
+
+    <div center><img width=40% alt="nodatafileexists" src="https://github.com/user-attachments/assets/9e36d777-b936-4a2f-ba90-f8afe1326f12" /></div>
+
 
     * Viewing an empty data file will prompt the system to display a message that there is no data. Return to the main menu by pressing any key and select `add` to add new records to your data file.
 
-    * <img width=25% height="154" alt="emptydatafile" src="https://github.com/user-attachments/assets/880f56a7-8246-4725-9859-a041dacef291" />
+
+    <div center><img text-align="center" width=40% alt="emptydatafile" src="https://github.com/user-attachments/assets/880f56a7-8246-4725-9859-a041dacef291" /></div>
+
 
     * Return to the main menu by pressing any key and select `add` to add new records to your data file.
 
