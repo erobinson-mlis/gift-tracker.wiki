@@ -1,4 +1,4 @@
-This document demonstrates for application users how to run and use the running application. 
+This document demonstrates for application users how to run GiftTracker and use the running application. 
 
 ### Running the application
 * Follow the instructions in the [Deployment Documentation](https://github.com/erobinson-mlis/gift-tracker/wiki/Deployment-Documentation) to deploy and run the application on your local system.
