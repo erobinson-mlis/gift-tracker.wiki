@@ -56,8 +56,8 @@ Create a software that simplifies gift idea tracking and purchasing for birthday
 #### UC6 Recipient records shall integrate with online calendar, such as Google Calendar.
   - *Functional requirements*
     - [FR6.1 A user shall securely enter account credentials for a Google cloud account.](https://github.com/erobinson-mlis/gift-tracker/issues/27)
-    - [FR6.2 The system shall synchronize persistent data with the user's Google Calendar account.](https://github.com/erobinson-mlis/gift-tracker/issues/28)
-    - [FR6.3 The user account shall be synchronized upon the entry of a new recipient record.](https://github.com/erobinson-mlis/gift-tracker/issues/29)
+    - [FR6.2 The system shall synchronize persistent data with the user's calendar account.](https://github.com/erobinson-mlis/gift-tracker/issues/28)
+    - [FR6.3 The calendar account shall be synchronized upon the entry of a new recipient record.](https://github.com/erobinson-mlis/gift-tracker/issues/29)
   - *Non-functional requirements* 
     - [NFR6.3 A user with account credentials should be able to set up account synchronization within 10 minutes.](https://github.com/erobinson-mlis/gift-tracker/issues/30)
 
