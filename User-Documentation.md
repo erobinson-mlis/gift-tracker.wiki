@@ -106,7 +106,7 @@ Enter Tom's birthday: (DD-MM-YYYY):
 12-31-2000
 Invalid format. Please enter the date as DD-MM-YYYY (e.g., 31-12-2010).
 
-Enter Eric's birthday: (DD-MM-YYYY): 
+Enter Tom's birthday: (DD-MM-YYYY): 
 31-12-2000
 ```
 #### Enter additional gift recipient and gift details. 
