@@ -8,6 +8,8 @@ Create a software that simplifies gift idea tracking and purchasing for birthday
     - [FR1.2 A user shall record the name of the recipient in the recipient record.](https://github.com/erobinson-mlis/gift-tracker/issues/4)
         - [FR1.2.1 The recipient first name shall be a minimum requirement for a record.](https://github.com/erobinson-mlis/gift-tracker/issues/55)
     - [FR1.3 A user shall record the birthdate of an recipient in the recipient record.](https://github.com/erobinson-mlis/gift-tracker/issues/5)
+        - [FR 1.3.1 The birthdate shall be validated to ensure interoperability.]
+
     - [FR1.4 A user shall record other important gifting dates (e.g., Christmas, Channukah) in the recipient record.](https://github.com/erobinson-mlis/gift-tracker/issues/6)
     - [FR1.5 A user shall record a list of gift ideas in the recipient record.](https://github.com/erobinson-mlis/gift-tracker/issues/7)
     - [FR1.5.1 A user shall enter the name of a gift in the recipient record.](https://github.com/erobinson-mlis/gift-tracker/issues/31)
