@@ -104,7 +104,7 @@ Enter first name:
 ```
 Enter Tom's birthday: (DD-MM-YYYY): 
 12-31-2000
-Invalid date. Please enter birthday as DD-MM-YYYY.
+Invalid format. Please enter the date as DD-MM-YYYY (e.g., 31-12-2010).
 
 Enter Eric's birthday: (DD-MM-YYYY): 
 31-12-2000
