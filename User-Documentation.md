@@ -99,8 +99,16 @@ Enter first name:
 - Enter the last name of the gift recipient and press `Enter`.
     - The system will automatically convert entries to sentence case.
 - Enter the birthday of the recipient and press `Enter`.
-    - While you may enter dates in whatever form you choose, we recommend following the `DD-MM-YYYY` format to best enable future features, such as birthday reminders, etc. 
+    - The birthdate must be entered in `DD-MM-YYYY` format to support upcoming system features such as birthday reminders, etc. 
+    - If an invalid birthdate is entered, the system will re-prompt the user to enter a birthdate in the required format.
+```
+Enter Tom's birthday: (DD-MM-YYYY): 
+12-31-2000
+Invalid date. Please enter birthday as DD-MM-YYYY.
 
+Enter Eric's birthday: (DD-MM-YYYY): 
+31-12-2000
+```
 #### Enter additional gift recipient and gift details. 
 - Enter a description of the gift item for this recipient. 
     - This can be any text on a single line. Pressing `Enter` will submit the description.
