@@ -59,17 +59,13 @@ Create a software that simplifies gift idea tracking and purchasing for birthday
   - *Functional requirements*
     - [FR 6.1 A user shall enter their first and last name as user data.](https://github.com/erobinson-mlis/gift-tracker/issues/67)
     - [FR 6.2 A user shall enter their email address as user data.](https://github.com/erobinson-mlis/gift-tracker/issues/68)
+      - [FR 6.2.1 The system shall validate the email address by ensuring proper format.](https://github.com/erobinson-mlis/gift-tracker/issues/74)
     - [FR 6.3 A user shall enter their telephone/SMS number as user data.](69)
+      - [FR 6.3.1 The system shall validate the telephone/SMS number by ensuring proper format.]()
     - [FR 6.4 A user shall save their user information (first name, last name, email address, and telephone number to a persistent data file.](https://github.com/erobinson-mlis/gift-tracker/issues/70)
     - [FR 6.5 A user shall load and view their user account data.](https://github.com/erobinson-mlis/gift-tracker/issues/71)
     - [FR 6.6 A user shall rewrite new user account data to the user account file at will.](https://github.com/erobinson-mlis/gift-tracker/issues/72)
     - [FR 6.7 A user shall be prompted with confirmation before overwriting existing a user account data file.](https://github.com/erobinson-mlis/gift-tracker/issues/73)
-
-
-
-
-
-
 
 #### UC7 Recipient records shall integrate with online calendar, such as Google Calendar.
   - *Functional requirements*
