@@ -55,13 +55,29 @@ Create a software that simplifies gift idea tracking and purchasing for birthday
     - [FR5.1 A user shall optionally enter a suggested gift cost (min/max) in a recipient record.](https://github.com/erobinson-mlis/gift-tracker/issues/25?reload=1)
     - [FR5.2 A user shall optionally enter a suggested amount (min/max) for specific occasions.](https://github.com/erobinson-mlis/gift-tracker/issues/26)
 
-#### UC6 Recipient records shall integrate with online calendar, such as Google Calendar.
+#### UC6 Recipient shall create, save, and view a personal user account data file.
   - *Functional requirements*
-    - [FR6.1 A user shall securely enter account credentials for a Google cloud account.](https://github.com/erobinson-mlis/gift-tracker/issues/27)
-    - [FR6.2 The system shall synchronize persistent data with the user's calendar account.](https://github.com/erobinson-mlis/gift-tracker/issues/28)
-    - [FR6.3 The calendar account shall be synchronized upon the entry of a new recipient record.](https://github.com/erobinson-mlis/gift-tracker/issues/29)
+    - [FR 6.1 A user shall enter their first and last name as user data.](https://github.com/erobinson-mlis/gift-tracker/issues/67)
+    - [FR 6.2 A user shall enter their email address as user data.](https://github.com/erobinson-mlis/gift-tracker/issues/68)
+    - [FR 6.3 A user shall enter their telephone/SMS number as user data.](69)
+    - [FR 6.4 A user shall save their user information (first name, last name, email address, and telephone number to a persistent data file.](https://github.com/erobinson-mlis/gift-tracker/issues/70)
+    - [FR 6.5 A user shall load and view their user account data.](https://github.com/erobinson-mlis/gift-tracker/issues/71)
+    - [FR 6.6 A user shall rewrite new user account data to the user account file at will.](https://github.com/erobinson-mlis/gift-tracker/issues/72)
+    - [FR 6.7 A user shall be prompted with confirmation before overwriting existing a user account data file.](https://github.com/erobinson-mlis/gift-tracker/issues/73)
+
+
+
+
+
+
+
+#### UC7 Recipient records shall integrate with online calendar, such as Google Calendar.
+  - *Functional requirements*
+    - [FR7.1 A user shall securely enter account credentials for a Google cloud account.](https://github.com/erobinson-mlis/gift-tracker/issues/27)
+    - [FR7.2 The system shall synchronize persistent data with the user's calendar account.](https://github.com/erobinson-mlis/gift-tracker/issues/28)
+    - [FR7.3 The calendar account shall be synchronized upon the entry of a new recipient record.](https://github.com/erobinson-mlis/gift-tracker/issues/29)
   - *Non-functional requirements* 
-    - [NFR6.3 A user with account credentials should be able to set up account synchronization within 10 minutes.](https://github.com/erobinson-mlis/gift-tracker/issues/30)
+    - [NFR7.3 A user with account credentials should be able to set up account synchronization within 10 minutes.](https://github.com/erobinson-mlis/gift-tracker/issues/30)
 
 ### Constraints
 1. System should run in a .NET 8.0 console
