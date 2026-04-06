@@ -6,4 +6,4 @@
 ## **Documentation**
 ### - [Developer Documentation](https://github.com/erobinson-mlis/gift-tracker/wiki/Developer-Documentation)
 ### - [Deployment Documentation](https://github.com/erobinson-mlis/gift-tracker/wiki/Deployment-Documentation)
-### - [User Documentation](https://github.com/erobinson-mlis/gift-tracker/wiki/User-Documentation)
+### - [User Documentation](https://github.com/erobinson-mlis/gift-tracker/wiki/User-Documentation-v2.0)
