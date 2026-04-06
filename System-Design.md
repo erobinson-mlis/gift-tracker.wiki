@@ -1,6 +1,7 @@
 ## Domain Model
 ### Class Diagram
-<img width=100% alt="GiftTracker-Class-Diagram" src="https://github.com/user-attachments/assets/a94e540e-c263-4d01-81f4-888b38690fe3" />
+v2
+<img width=100% alt="SystemClassDiagramV2 0" src="https://github.com/user-attachments/assets/99a6d1e7-117a-4058-9836-300c764e1683" />
 
 ### Activity Diagram
 <img width=100% alt="GiftTracker-Activity-Diagram" src="https://github.com/user-attachments/assets/74603bbb-eede-4e98-a2a3-d9f3fb8c54f6" />
