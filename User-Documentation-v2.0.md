@@ -8,7 +8,6 @@ This document demonstrates for application users how to run GiftTracker and use 
 
 ### Splash screen
 * When the application loads, you will be presented with a welcome message. Simply press any key to continue to use the software.
-
 ```        
                🎁GiftTracker🎁
 
@@ -162,9 +161,12 @@ Select mode
     - Re-enter your email, making sure that periods and the @ symbol are properly placed.
 ```
 Please enter your email address:
-bob.gmail.com
+bob.smith.nasa.gov
 
 Invalid email format. Please try again.
+
+Please enter your email address:
+bob.smith@nasa.gov
 ```
   - Similarly if you attempt to enter an invalid telephone number, you may also be prompted with an `Invalid format` message.
     - Follow the prompt and ensure that your entry is a 10-digit number separated by hyphens, e.g., `555-222-3333`.
