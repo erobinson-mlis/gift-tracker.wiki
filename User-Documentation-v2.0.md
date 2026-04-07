@@ -151,12 +151,12 @@ The user can enter personal account information to enable calendar synchronizati
 ```
 Select mode
 
-> Add user
-  View user account
+> View user account
+  Edit user account
   Go back
 ```
-#### Adding user account information
-* Selecting `Add user` will prompt you to enter your name, email address and telephone number. 
+#### Editing user account information
+* Selecting `Edit user account` will prompt you to enter your name, email address and telephone number. 
   - To ensure valid data for calendar synchronization, you must use a properly formatted email address. 
     - If you attempt to enter an invalid email address, you may be prompted with an `Invalid format` message.
     - Re-enter your email, making sure that periods and the @ symbol are properly placed.
@@ -191,10 +191,14 @@ Is this correct
 > yes          
   no           
   cancel
-```   
+```  
+* When editing existing account data, if the current information is correct, you may just press `Enter` to retain that information without change. 
+
 #### Viewing user account information
 * Selecting `View user account` from the User Account Menu will display the current user account information
 ```
+Loading data from file...
+
 Name: Bob Jones
 Email: bob.jones@nasa.gov
 Telephone/SMS number: 555-222-3333
