@@ -4,10 +4,10 @@ v2
 <img width=100% alt="SystemClassDiagramV2 0" src="https://github.com/user-attachments/assets/99a6d1e7-117a-4058-9836-300c764e1683" />
 
 ### Activity Diagrams
-<img width="698" height="815" alt="Activity-Diagram-Add-User" src="https://github.com/user-attachments/assets/5c3379a9-56ce-4a14-9e1c-d4a6b8b28ae4" />
-<img width="704" height="830" alt="Activity-Diagram-View-User" src="https://github.com/user-attachments/assets/c01fb2b4-19f1-4543-9c85-8034c5d55d7b" />
-<img width="731" height="793" alt="Activity-Diagram-Add-Recipient-Record" src="https://github.com/user-attachments/assets/4f019a2d-e1c1-45e9-a277-42d1b24fe17d" />
-<img width="709" height="778" alt="Activity-Diagram-View-Recipient-Record" src="https://github.com/user-attachments/assets/208aa2fa-9257-4727-838c-4c66a502c91e" />
+<img width=100% alt="Activity-Diagram-Add-User" src="https://github.com/user-attachments/assets/5c3379a9-56ce-4a14-9e1c-d4a6b8b28ae4" />
+<img width=100% alt="Activity-Diagram-View-User" src="https://github.com/user-attachments/assets/c01fb2b4-19f1-4543-9c85-8034c5d55d7b" />
+<img width=100% alt="Activity-Diagram-Add-Recipient-Record" src="https://github.com/user-attachments/assets/4f019a2d-e1c1-45e9-a277-42d1b24fe17d" />
+<img width=100% alt="Activity-Diagram-View-Recipient-Record" src="https://github.com/user-attachments/assets/208aa2fa-9257-4727-838c-4c66a502c91e" />
 
 
 ## Architecture
