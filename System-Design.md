@@ -8,7 +8,8 @@ v2
 <img width=100% alt="Activity-Diagram-View-User" src="https://github.com/user-attachments/assets/c01fb2b4-19f1-4543-9c85-8034c5d55d7b" />
 <img width=100% alt="Activity-Diagram-Add-Recipient-Record" src="https://github.com/user-attachments/assets/4f019a2d-e1c1-45e9-a277-42d1b24fe17d" />
 <img width=100% alt="Activity-Diagram-View-Recipient-Record" src="https://github.com/user-attachments/assets/208aa2fa-9257-4727-838c-4c66a502c91e" />
-<img width=100% alt="Activity-Diagram-View-Recipient-Record" src="https://github.com/user-attachments/assets/b4dde665-47a6-408e-ae2f-a324146e387e" />
+<img width=100% alt="Activity-Diagram-Edit-Recipient-Record" src="https://github.com/user-attachments/assets/272321f2-3d73-4b38-b688-ae9d02a7687d" />
+
 
 
 
