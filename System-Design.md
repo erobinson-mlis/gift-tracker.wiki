@@ -1,6 +1,5 @@
 ## Domain Model
 ### Class Diagram
-v2
 <img width=100% alt="SystemClassDiagramV2 0" src="https://github.com/user-attachments/assets/99a6d1e7-117a-4058-9836-300c764e1683" />
 
 ### Activity Diagrams
