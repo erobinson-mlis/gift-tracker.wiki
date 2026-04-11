@@ -21,61 +21,69 @@
 <img width=100% alt="GiftTracker-UI-Architecture" src="https://github.com/user-attachments/assets/6b731e54-237e-4317-b28e-b67c7c7f5439" />
 
 ## User Interface Logic
-### Record entry (console interface)
-Loop Main: `MAIN_LOOP`
-  - Select mode > (Create record, View, Exit)
-  - Create record
-    - Enter loop: `LOOP_RECORD_CREATION`
-        - Enter recipient name: `recipient_name`
-        - Enter birthdate: `recipient_birthdate`
-        - Enter gift description: `gift_description`
-        - Enter gift price (optional): `gift_price`
-        - Enter vendor name (optional): `vendor_name`
-        - Enter vendor URL (optional): `vendor_url`
-        - Select Save data
-        - Save data : `datafile.json`
-        - Display "Enter another record?"
-        - Select (Yes, No)
-         - if Yes: 
-           - Enter loop: `LOOP_RECORD_CREATION`
-         - if No:
-           - Return to `MAIN_LOOP`
+### Add Recipient Record (console interface)
+Loop Main: `LOOP_MAIN_MENU`
+  - Select `mode` > (`Records`, `User Information`, `Exit`)
+    - Records
+        - Enter loop: `RECORDS_MODE_LOOP
+        - Select `record_mode` > (`Add`, `View`, `Edit`)
+          - if `Add`
+             - Enter loop: `LOOP_ADD_RECORD`
+               - Enter record data
+                 - Enter recipient first name: `firstName`
+                 - Enter recipient last name: `lastName`
+                 - Enter birthdate: `Birthdate`
+                 - Enter gift description: `giftDescription`
+               - Display `Confirm record entry?`
+               - Enter loop: `YES_NO_LOOP`
+                 - Select > (`Yes`, `No`)
+                 - if `Yes`: 
+                   - Enter loop: `LOOP_ADD_RECORD`
+                 - if `No`:
+                   - Return to `LOOP_MAIN_MENU`
+               - "Enter another record?"
+                 - Enter loop: `YES_NO_LOOP`
+                   - Select  > (`Yes`, `No`)
+                   - if Yes: 
+                     - Return to loop: `LOOP_ADD_RECORD`
+                   - if No:
+                    - Return to `LOOP_MAIN_MENU`
 
-### View upcoming dates (console entry)
-Loop Main: `MAIN_LOOP`
-  - Select mode > (Create record, View, Exit)
-    - View
-      - Enter View loop: LOOP_VIEW:
-        - Select view (Record, Upcoming dates)
-          - Upcoming dates
-            - Enter loop: `LOOP_UPCOMING_DATES`
-              - Display upcoming dates: `display_upcoming_dates`
-              - Select (Go back, Home, Exit)
-                - if Go back:
-                  - Enter Select view loop : SELECT_VIEW
-                - if Home: 
-                  - Return to `MAIN_LOOP`
-                - if Exit:
-                  - END
-
-### View record (console entry)
-Loop Main: `MAIN_LOOP`
-  - Select mode > (Create record, View, Exit)
-    - View
-      - Enter View loop: LOOP_VIEW:
+### View Recipient Record (console entry)
+Loop Main: `LOOP_MAIN_MENU`
+  - Select mode > (`Records`, `User Information`, `Exit`)
+    - if `View
+      - Enter View loop: `LOOP_RECORDS`:
         - Select view (View Record, View upcoming dates)
-          - View record
+          - if `View record`:
             - Enter loop: `LOOP_VIEW_RECORD`
               - Display record selection: `select_record`
-                - Enter recipient name
+                - Select recipient name
                 - Submit
-              - Display recipient record : `record_id`
-              - Select (Go back, Home, Exit)
-                - if Go back:
-                  - Enter Select view loop : SELECT_VIEW
-                - if Home: 
-                  - Return to `MAIN_LOOP`
-                - if Exit:
-                  - END
+              - Display recipient record
+              - Return to `LOOP_RECORDS`
+
+### Add User Account Information (Console interface)
+Loop Main: `LOOP_MAIN_MENU`
+  - Select `mode` > (`Records`, `User Information`, `Exit`)
+    - if `User Information`
+        - Enter loop: `USER_MODE_LOOP
+        - Select user mode > (`Add`, `View`)
+          - if `Add`
+             - Enter loop: `LOOP_ADD_USER`
+               - Enter user data
+                 - Enter user first name: `firstName`
+                 - Enter user last name: `lastName`
+                 - Enter user email address: `emailAddress`
+                 - Enter user's SMS/telephone number: `smsNumber`
+               - Confirm record entry
+               - Enter loop: `YES_NO_LOOP`
+                 - Select > (`Yes`, `No`)
+                 - if `Yes`: 
+                   - Save data to `userInformationFile`
+                   - Return to loop: `MAIN_MENU_LOOP`
+                 - if `No`:
+                   - Return to loop `LOOP_ADD_USER`
+
 
 ### See [UI Prototypes](https://github.com/erobinson-mlis/gift-tracker/wiki#prototypes) for visual GUI interface
