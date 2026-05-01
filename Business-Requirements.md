@@ -28,7 +28,7 @@ Create a software that simplifies gift idea tracking and purchasing for birthday
 #### UC2: A user shall save recipient records to a persistent data file
   - *Functional requirements*
     - [FR2.1 A user shall save new recipient records to the persistent data file upon creation.](https://github.com/erobinson-mlis/gift-tracker/issues/12)
-    - [FR2.2 A user shall select 'Read Data' mode to view records.](https://github.com/erobinson-mlis/gift-tracker/issues/13)
+    - [FR2.2 If no recipient data file is present (e.g., new user), one will be created.](https://github.com/erobinson-mlis/gift-tracker/issues/92)
   - *Non-functional requirements*  
     - [NFR2.1 Database should scale up to 1000 entries without significant impact to use.](https://github.com/erobinson-mlis/gift-tracker/issues/14)
     - [NFR2.2 The data file shall be saved to persistent memory within 2 seconds.](https://github.com/erobinson-mlis/gift-tracker/issues/15)
