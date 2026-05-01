@@ -32,29 +32,11 @@ Press any key to continue.
 - Select `Add new record` to create new gift idea record and save it to the data store.
 - Enter `Exit` to exit the application and return to the terminal.
 
-### Viewing existing gifting records
-* Selecting `View all records` from the main menu will present the user with a list of all previously entered records. 
-```
-Loading data from file...
+### Entering gift tracking records
 
-Name: Allen Smith
-Birthday: 01-01-2004
-Gift Idea: Book on C#
-Vendor: Amazon
-Vendor URL: amazon.com
-Price Range: $40
-
-Name: Barbara Jones
-Birthday: 02-02-2002
-Gift Idea: Coffee cup
-Vendor: Amazon
-Vendor URL: amazon.com
-Price Range: $15
-
-Press any key to continue.
-```
-- This display will remain until the user presses another key to continue
-- Pressing any key will return the user to the main menu.
+- Selecting `Add new record` from the main menu will present the user with a series of data fields. 
+    - The system will display `Let's create a new record...` and begin to prompt the user for recipient and gift information.
+    -  All fields other than first name are *optional* and can be left blank by simply pressing enter. 
 
 ### Data files
 - The system will store all records in a local `.txt` file. 
@@ -77,12 +59,6 @@ Return to menu to add new records.
 Press any key to continue.
 ```
 - Return to the main menu by pressing any key and select `Add new record` to create gift records in your data file.
-
-### Entering gift tracking records
-
-- Selecting `Add new record` from the main menu will present the user with a series of data fields. 
-    - The system will display `Let's create a new record...` and begin to prompt the user for recipient and gift information.
-    -  All fields other than first name are *optional* and can be left blank by simply pressing enter. 
 
 #### Enter information for the gift recipient.
 - You will be prompted to enter the first name of the gift recipient. 
@@ -141,10 +117,34 @@ Is this correct
 * Returning to the main menu
 - Pressing any key after the data has been saved will return you to the main menu.
 
+### Viewing existing gifting records
+* Selecting `View all records` from the main menu will present the user with a list of all previously entered records. 
+```
+Loading data from file...
+
+Name: Allen Smith
+Birthday: 01-01-2004
+Gift Idea: Book on C#
+Vendor: Amazon
+Vendor URL: amazon.com
+Price Range: $40
+
+Name: Barbara Jones
+Birthday: 02-02-2002
+Gift Idea: Coffee cup
+Vendor: Amazon
+Vendor URL: amazon.com
+Price Range: $15
+
+Press any key to continue.
+```
+- This display will remain until the user presses another key to continue
+- Pressing any key will return the user to the main menu.
+
 
 ## User Account Menu
 The user can enter personal account information to enable calendar synchronization and SMS alerts for important occasions. While the user can currently enter the data for their accounts, the alert and synchronization features are not currently available, but are planned for GiftTracker v3.0.
-* Selecting `User account` from the main menu will bring you to the User Account Menu. Here you can manage your email address and SMS accounts for synchronizing recorded occasions with calendars and receiving SMS notiifications. From here you can either add user information, or view the current user information.
+* Selecting `User account` from the main menu will bring you to the User Account Menu. Here you can manage your email address and SMS accounts for synchronizing recorded occasions with calendars and receiving SMS notifications. From here you can either add user information, or view the current user information.
 
 ***Note that while users can currently enter their account information, alerts and synchronization are planned to be released with v3.0.***
 ```
