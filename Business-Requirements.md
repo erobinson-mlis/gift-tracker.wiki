@@ -7,12 +7,13 @@ Create a software that simplifies gift idea tracking and purchasing for birthday
     - [FR1.1 A user shall create a recipient record.](https://github.com/erobinson-mlis/gift-tracker/issues/3)
     - [FR1.2 A user shall record the name of the recipient in the recipient record.](https://github.com/erobinson-mlis/gift-tracker/issues/4)
         - [FR1.2.1 The recipient first name shall be a minimum requirement for a record.](https://github.com/erobinson-mlis/gift-tracker/issues/55)
+        - [FR1.2.2 The recipient first and last shall be saved with consistent first letter capitalization.](https://github.com/erobinson-mlis/gift-tracker/issues/85)
     - [FR1.3 A user shall record the birthdate of an recipient in the recipient record.](https://github.com/erobinson-mlis/gift-tracker/issues/5)
         - [FR 1.3.1 The birthdate shall be validated to ensure interoperability.](https://github.com/erobinson-mlis/gift-tracker/issues/56)
 
     - [FR1.4 A user shall record other important gifting dates (e.g., Christmas, Channukah) in the recipient record.](https://github.com/erobinson-mlis/gift-tracker/issues/6)
     - [FR1.5 A user shall record a list of gift ideas in the recipient record.](https://github.com/erobinson-mlis/gift-tracker/issues/7)
-    - [FR1.5.1 A user shall enter the name of a gift in the recipient record.](https://github.com/erobinson-mlis/gift-tracker/issues/31)
+    - [FR1.5.1 A user shall enter a gift description in the recipient record.](https://github.com/erobinson-mlis/gift-tracker/issues/31)
     - [FR1.5.2 A user shall enter gift information (item, price, and optional purchase URL) in the gift field of the recipient record.](https://github.com/erobinson-mlis/gift-tracker/issues/32)
     - [FR1.6 A user shall select 'Create Record' operation mode to enter a new recipient.](https://github.com/erobinson-mlis/gift-tracker/issues/8)
     - [FR1.7 A user shall confirm record creation details before saving to datafile.](https://github.com/erobinson-mlis/gift-tracker/issues/39) 
@@ -66,10 +67,16 @@ Create a software that simplifies gift idea tracking and purchasing for birthday
     - [FR 6.5 A user shall load and view their user account data.](https://github.com/erobinson-mlis/gift-tracker/issues/71)
     - [FR 6.6 A user shall rewrite new user account data to the user account file at will.](https://github.com/erobinson-mlis/gift-tracker/issues/72)
     - [FR 6.7 A user shall be prompted with confirmation before overwriting existing a user account data file.](https://github.com/erobinson-mlis/gift-tracker/issues/73)
+    - [FR 6.8 If no user data file is present, a new file shall be created.](https://github.com/erobinson-mlis/gift-tracker/issues/86)
+
 
 #### UC7 Recipient records shall integrate with online calendar, such as Google Calendar.
   - *Functional requirements*
     - [FR7.1 A user shall securely enter account credentials for a Google cloud account.](https://github.com/erobinson-mlis/gift-tracker/issues/27)
+        - [FR7.1.1 A user shall save the SMTP server address to their user account for accessing cloud services.](https://github.com/erobinson-mlis/gift-tracker/issues/87)
+        - [FR7.1.2 A user shall save their SMTP email address to their user account for accessing cloud services.](https://github.com/erobinson-mlis/gift-tracker/issues/88)
+        - [FR7.1.3 A user shall save the SMTP email password to their user account for accessing cloud services.](https://github.com/erobinson-mlis/gift-tracker/issues/89)
+
     - [FR7.2 The system shall synchronize persistent data with the user's calendar account.](https://github.com/erobinson-mlis/gift-tracker/issues/28)
     - [FR7.3 The calendar account shall be synchronized upon the entry of a new recipient record.](https://github.com/erobinson-mlis/gift-tracker/issues/29)
   - *Non-functional requirements* 
